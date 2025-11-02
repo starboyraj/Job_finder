@@ -1,0 +1,32 @@
+export const jobs = [
+  {
+    id: 1,
+    title: "Frontend Developer",
+    company: "Nimbus Labs",
+    location: "Bengaluru, India",
+    type: "Full-time",
+    salary: "₹35k - ₹55k",
+    tags: ["React", "TypeScript", "Tailwind"],
+    posted: "2025-10-30",
+  },
+  {
+    id: 2,
+    title: "Backend Engineer",
+    company: "Aurora Systems",
+    location: "Remote",
+    type: "Contract",
+    salary: "₹40k - ₹70k",
+    tags: ["Node.js", "Express", "MongoDB"],
+    posted: "2025-10-25",
+  },
+  {
+    id: 3,
+    title: "UI/UX Designer",
+    company: "PixelCraft",
+    location: "Delhi, India",
+    type: "Full-time",
+    salary: "₹30k - ₹50k",
+    tags: ["Figma", "Prototyping", "Research"],
+    posted: "2025-10-28",
+  },
+];
